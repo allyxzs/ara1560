@@ -1,0 +1,67 @@
+{
+  "business_name": "Loja Verde da Ana (fictional)",
+  "reference_date": "2026-12-18",
+  "activity": "commerce",
+  "employees": 0,
+  "das_amount": 75.9,
+  "annual_cap": 81000,
+  "monthly_revenues": [
+    {
+      "month": "2026-01",
+      "amount": 4200
+    },
+    {
+      "month": "2026-02",
+      "amount": 4550
+    },
+    {
+      "month": "2026-03",
+      "amount": 5100
+    },
+    {
+      "month": "2026-04",
+      "amount": 4980
+    },
+    {
+      "month": "2026-05",
+      "amount": 5400
+    },
+    {
+      "month": "2026-06",
+      "amount": 5750
+    },
+    {
+      "month": "2026-07",
+      "amount": 6100
+    },
+    {
+      "month": "2026-08",
+      "amount": 5980
+    },
+    {
+      "month": "2026-09",
+      "amount": 6300
+    },
+    {
+      "month": "2026-10",
+      "amount": 6650
+    },
+    {
+      "month": "2026-11",
+      "amount": 6900
+    }
+  ],
+  "das_paid_months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10"
+  ],
+  "dasn_filed_for_previous_year": true
+}
